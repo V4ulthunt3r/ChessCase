@@ -62,7 +62,7 @@
         version: '',
         /* final: false keeps the footer label "pre-release" and the page on noindex.
            Flip to true only once the reviewed policy is published at these URLs. */
-        privacy: { en: 'privacy-android.html', de: 'privacy-android-de.html', final: false },
+        privacy: { en: 'privacy-android.html', de: 'privacy-android-de.html', final: true },
         facts: {
           en: [
             ['i-foldable', 'Made for Android foldables'],
