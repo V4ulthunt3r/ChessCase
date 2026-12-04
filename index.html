@@ -35,6 +35,7 @@
     "applicationCategory": "GameApplication",
     "applicationSubCategory": "Chess",
     "operatingSystem": "iOS 18 or later; Android 8.0 or later (in development)",
+    "installUrl": "https://apps.apple.com/app/id6831108616",
     "publisher": { "@type": "Organization", "name": "Alpine Swift" },
     "author": { "@type": "Person", "name": "Peter Hildel" }
   }
@@ -51,7 +52,7 @@
       } catch (e) {}
     })();
   </script>
-  <script src="assets/platforms.js?v=1"></script>
+  <script src="assets/platforms.js?v=2"></script>
   <noscript><style>.platform-pick { display: none; }</style></noscript>
   <link rel="stylesheet" href="assets/landing.css?v=5">
 </head>
@@ -113,10 +114,10 @@
         </p>
         <div class="btn-row">
           <span class="platform-stack">
-            <span class="store-badge" data-store="ios" data-variant="ios" aria-label="Coming soon to the App Store">
+            <a class="store-badge" href="https://apps.apple.com/app/id6831108616" rel="noopener" data-store="ios" data-variant="ios" aria-label="Download on the App Store">
               <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-apple"/></svg>
-              <span><small>Coming soon to the</small><b>App Store</b></span>
-            </span>
+              <span><small>Download on the</small><b>App Store</b></span>
+            </a>
             <span class="store-badge" data-store="android" data-variant="android" aria-label="Coming soon to Google Play">
               <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-store"/></svg>
               <span><small>Coming soon to</small><b>Google Play</b></span>
@@ -849,7 +850,7 @@
   <section class="block tinted" id="get">
     <div class="wrap cta reveal">
       <img class="hero-icon" src="assets/icon-512.png" alt="" width="112" height="112">
-      <h2>Your move, soon.</h2>
+      <h2 class="platform-stack"><span data-variant="ios">Your move.</span><span data-variant="android">Your move, soon.</span></h2>
       <div class="platform-pick">
         <small id="cta-platform">Choose your platform</small>
         <div class="platform-switch" role="group" aria-labelledby="cta-platform">
@@ -858,14 +859,14 @@
         </div>
       </div>
       <div class="platform-stack">
-        <p class="lede" data-variant="ios">Chess Case is on its way to the App Store — made for iPhone Duo, at home on every iPhone and iPad.</p>
+        <p class="lede" data-variant="ios">Chess Case is now on the App Store — made for iPhone Duo, at home on every iPhone and iPad.</p>
         <p class="lede" data-variant="android">Chess Case for Android is in development — made for foldables, at home on Android phones.</p>
       </div>
       <div class="platform-stack" style="justify-items:center">
-        <span class="store-badge" data-store="ios" data-variant="ios" aria-label="Coming soon to the App Store">
+        <a class="store-badge" href="https://apps.apple.com/app/id6831108616" rel="noopener" data-store="ios" data-variant="ios" aria-label="Download on the App Store">
           <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-apple"/></svg>
-          <span><small>Coming soon to the</small><b>App Store</b></span>
-        </span>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
         <span class="store-badge" data-store="android" data-variant="android" aria-label="Coming soon to Google Play">
           <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-store"/></svg>
           <span><small>Coming soon to</small><b>Google Play</b></span>

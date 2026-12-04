@@ -21,8 +21,8 @@
         name: 'iOS',
         /* comingSoon | beta | available. "beta" and "available" need a valid URL below,
            otherwise the page falls back to "comingSoon". */
-        status: 'comingSoon',
-        storeUrl: '',                 /* https://apps.apple.com/… once the app is live */
+        status: 'available',
+        storeUrl: 'https://apps.apple.com/app/id6831108616',
         betaUrl: '',                  /* https://testflight.apple.com/join/… for a public beta */
         urlPattern: /^https:\/\/(apps\.apple\.com|testflight\.apple\.com)\//,
         store: 'App Store',
@@ -32,7 +32,7 @@
           de: { comingSoon: 'Bald im', beta: 'Zur Beta für den', available: 'Laden im' }
         },
         icon: 'i-apple',
-        version: '',                  /* e.g. '1.0' once released; empty hides the row */
+        version: '1.0',               /* the version on the App Store; empty hides the row */
         privacy: { en: 'privacy.html', de: 'privacy-de.html', final: true },
         facts: {
           en: [
